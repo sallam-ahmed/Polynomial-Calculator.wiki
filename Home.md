@@ -1,6 +1,6 @@
 # Polynomial Calculator
 
-## Faculty of Computer and Information Sciences- Ain Shams University, Data Structure 2015 course project
+## Data Structure 2015 Course Project - Faculty of Computer and Information Sciences - Ain Shams University.
 
 **The project aims to solving polynomials as well as:**
 
