@@ -16,16 +16,17 @@
 - Improving UX [Applying RTF]
 - Polynomials parser from input text.
 - Enhancing multi-threaded history load.
-
-## Phase 4:
 - Add derivative.
 - Add substitution.
 - Improve multi-threaded save / load / exit.
 - Add Splash screen loading for user.
+
+## Phase 4:
 - Cipher the history log.
 - Save history log as a separate file.
 - Load history log from an open with shell option.
+- Graphing two polynomials and resultant polynomial.
 
-**Phase 3 finished (_release 1_)**
+**Phase 3 finished [_release v1.0.0-alpha_](https://github.com/Ahmed-YehiaGPEL/Polynomial-Calculator/tree/v1.0.0-alpha)**
 ## Current Phase
 **Phase 4**
