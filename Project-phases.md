@@ -17,5 +17,15 @@
 - Polynomials parser from input text.
 - Enhancing multi-threaded history load.
 
-### Current Phase
-**Phase 3 - 22/12/2015**
+## Phase 4:
+- Add derivative.
+- Add substitution.
+- Improve multi-threaded save / load / exit.
+- Add Splash screen loading for user.
+- Cipher the history log.
+- Save history log as a separate file.
+- Load history log from an open with shell option.
+
+**Phase 3 finished (_release 1_)**
+## Current Phase
+**Phase 4**
