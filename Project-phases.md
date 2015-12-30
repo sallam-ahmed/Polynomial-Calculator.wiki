@@ -26,6 +26,12 @@
 - Save history log as a separate file.
 - Load history log from an open with shell option.
 - Graphing two polynomials and resultant polynomial.
+- History compression to improve redundancy and reduce size.
+- Exporting log and history to PDF and Excel files.
+
+## Phase 5:
+- Android release fully functional
+- Linux release fully functional.
 
 **Phase 3 finished [_release v1.0.0-alpha_](https://github.com/Ahmed-YehiaGPEL/Polynomial-Calculator/tree/v1.0.0-alpha)**
 ## Current Phase
