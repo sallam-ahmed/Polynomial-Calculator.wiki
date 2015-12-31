@@ -32,6 +32,7 @@
 ## Phase 5:
 - Android release fully functional
 - Linux release fully functional.
+- Operations on _n_ polynomials.
 
 **Phase 3 finished [_release v1.0.0-alpha_](https://github.com/Ahmed-YehiaGPEL/Polynomial-Calculator/tree/v1.0.0-alpha)**
 ## Current Phase
